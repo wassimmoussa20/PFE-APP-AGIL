@@ -1,0 +1,104 @@
+<!-- Page d'accueil SNDP AGIL -->
+<div class="home-container">
+  <!-- Header avec logo -->
+  <header class="header">
+    <div class="logo-section">
+      <img src="/assets/logo.png" alt="SNDP AGIL Logo" class="logo" onerror="this.src='/assets/logo-test.svg'; console.error('Logo PNG failed, using SVG fallback')">
+      <h1 class="company-title">SNDP AGIL Energy</h1>
+      <p class="company-subtitle">Société Nationale de Distribution des Pétroles</p>
+    </div>
+  </header>
+
+  <!-- Section principale -->
+  <main class="main-content">
+    <!-- Présentation de l'entreprise -->
+    <section class="company-info">
+      <div class="info-card">
+        <h2>🏢 À propos de SNDP AGIL</h2>
+        <p>
+          La SNDP AGIL Energy est une société de grande envergure spécialisée dans la distribution de produits pétroliers en Tunisie. 
+          Nous nous distinguons par notre expertise technologique de pointe et notre engagement envers l'efficacité énergétique.
+        </p>
+      </div>
+
+      <!-- Nos produits et services -->
+      <div class="products-section">
+        <h2>🛢️ Nos Produits & Services</h2>
+        <div class="products-grid">
+          <div class="product-card">
+            <h3>⛽ Stations Services</h3>
+            <p>Réseau national de stations-services modernes</p>
+          </div>
+          <div class="product-card">
+            <h3>✈️ Aviation</h3>
+            <p>Carburants aviation et services aéroportuaires</p>
+          </div>
+          <div class="product-card">
+            <h3>🚗 Carburants</h3>
+            <p>Distribution de carburants de qualité supérieure</p>
+          </div>
+          <div class="product-card">
+            <h3>🔥 Gaz</h3>
+            <p>Solutions GPL pour particuliers et entreprises</p>
+          </div>
+          <div class="product-card">
+            <h3>🛢️ Lubrifiants</h3>
+            <p>Gamme complète de lubrifiants industriels</p>
+          </div>
+          <div class="product-card">
+            <h3>🚢 Marine</h3>
+            <p>Carburants et services portuaires</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section de connexion -->
+    <section class="login-section">
+      <div class="login-card">
+        <h2>🔐 Accès Dashboard Business Intelligence</h2>
+        <p>Connectez-vous avec n'importe quelle adresse email valide</p>
+        
+        <form class="login-form" (ngSubmit)="onLogin()">
+          <div class="form-group">
+            <label for="email">📧 Email</label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              [(ngModel)]="loginData.email"
+              required 
+              placeholder="votre.email&#64;exemple.com">
+          </div>
+          
+          <div class="form-group">
+            <label for="password">🔒 Mot de passe</label>
+            <input 
+              type="password" 
+              id="password" 
+              name="password" 
+              [(ngModel)]="loginData.password"
+              required 
+              placeholder="••••••••">
+          </div>
+          
+          <button type="submit" class="login-btn">
+            Se connecter
+          </button>
+          
+          <div class="form-links">
+            <a href="#" class="forgot-password" (click)="onForgotPassword()">
+              📧 Mot de passe oublié ?
+            </a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 SNDP AGIL Energy - Tous droits réservés</p>
+    <p>Efficacité énergétique et technologie de pointe</p>
+  </footer>
+</div>

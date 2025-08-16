@@ -1,0 +1,341 @@
+/* Styles pour le Dashboard */
+.dashboard-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.dashboard-header {
+  background: linear-gradient(135deg, #ffd400 0%, #ffb700 100%);
+  color: #1a1a1a;
+  padding: 1rem 0;
+  box-shadow: 0 2px 10px rgba(255, 212, 0, 0.3);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 50px;
+  max-width: 200px;
+  width: auto;
+  background: white;
+  padding: 5px;
+  border-radius: 5px;
+  display: block;
+  object-fit: contain;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  flex-grow: 1;
+  text-align: center;
+  color: #1a1a1a;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(255, 212, 0, 0.3);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-welcome {
+  color: #1a1a1a;
+  font-weight: 500;
+  font-size: 0.9rem;
+  background: rgba(26, 26, 26, 0.1);
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  border: 1px solid rgba(26, 26, 26, 0.2);
+}
+
+.logout-btn {
+  background: rgba(26, 26, 26, 0.8);
+  color: #ffd400;
+  border: 2px solid #ffd400;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: rgba(26, 26, 26, 1);
+  color: white;
+  border-color: #ffb700;
+}
+
+/* Navigation */
+.dashboard-nav {
+  background: rgba(255, 212, 0, 0.1);
+  border-bottom: 2px solid rgba(255, 212, 0, 0.3);
+  padding: 1rem 0;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-btn {
+  background: rgba(255, 212, 0, 0.1);
+  border: 2px solid rgba(255, 212, 0, 0.3);
+  color: #ffd400;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 212, 0, 0.2);
+  border-color: #ffd400;
+}
+
+.nav-btn.active {
+  background: linear-gradient(135deg, #ffd400 0%, #ffb700 100%);
+  color: #1a1a1a;
+  border-color: transparent;
+  font-weight: bold;
+}
+
+/* Contenu */
+.dashboard-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.content-section {
+  background: rgba(255, 212, 0, 0.05);
+  border: 2px solid rgba(255, 212, 0, 0.2);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(255, 212, 0, 0.1);
+}
+
+.content-section h2 {
+  margin-top: 0;
+  color: #ffd400;
+  border-bottom: 2px solid rgba(255, 212, 0, 0.3);
+  padding-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Section PowerBI */
+.powerbi-section {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+/* Container pour l'iframe PowerBI */
+.powerbi-embed-container {
+  width: 100%;
+  height: 600px;
+  margin: 2rem 0;
+  border: 2px solid rgba(255, 212, 0, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.powerbi-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* Actions PowerBI */
+.powerbi-actions {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.powerbi-description {
+  color: #ffd400;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  font-style: italic;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.action-btn {
+  background: linear-gradient(135deg, #ffd400, #ffb700);
+  color: #1a1a1a;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-top: 1rem;
+  box-shadow: 0 4px 15px rgba(255, 212, 0, 0.3);
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 212, 0, 0.4);
+  background: linear-gradient(135deg, #ffb700, #ffa000);
+}
+
+/* Section Prédiction */
+.prediction-section {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.prediction-form {
+  background: rgba(255, 212, 0, 0.1);
+  border: 2px solid rgba(255, 212, 0, 0.3);
+  padding: 2rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.prediction-form label {
+  display: block;
+  color: #ffd400;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.month-input {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid rgba(255, 212, 0, 0.3);
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.month-input:focus {
+  outline: none;
+  border-color: #ffd400;
+  box-shadow: 0 0 0 3px rgba(255, 212, 0, 0.2);
+}
+
+.predict-btn {
+  background: linear-gradient(135deg, #ffd400, #ffb700);
+  color: #1a1a1a;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 212, 0, 0.3);
+}
+
+.predict-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 212, 0, 0.4);
+  background: linear-gradient(135deg, #ffb700, #ffa000);
+}
+
+/* Résultat de prédiction */
+.prediction-result {
+  background: linear-gradient(135deg, #ffd400, #ffb700);
+  color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.prediction-result h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.result-value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 1rem 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.chart-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.chart-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Section Profil */
+.profile-section {
+  padding: 2rem 0;
+}
+
+.user-info, .account-actions {
+  background: rgba(255, 212, 0, 0.1);
+  border: 1px solid rgba(255, 212, 0, 0.3);
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.user-info h3, .account-actions h3 {
+  color: #ffd400;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.user-info p {
+  color: #ffd400;
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.user-info strong {
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  
+  .nav-container {
+    flex-direction: column;
+  }
+  
+  .dashboard-content {
+    padding: 1rem;
+  }
+  
+  .result-value {
+    font-size: 2rem;
+  }
+}

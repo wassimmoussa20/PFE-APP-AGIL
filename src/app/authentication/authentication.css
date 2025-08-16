@@ -1,0 +1,326 @@
+/* Styles pour la page d'accueil SNDP AGIL */
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.header {
+  background: rgba(255, 212, 0, 0.95);
+  padding: 1rem 0;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(255, 212, 0, 0.3);
+  /* Header s'adapte au contenu et reste centré */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-section {
+  /* Centrer le contenu et adapter à la taille du logo */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 2rem;
+  /* Taille maximale adaptée au logo */
+  max-width: fit-content;
+}
+
+.logo {
+  max-height: 300px;
+  max-width: 1000px;
+  width: auto;
+  height: auto;
+  margin-bottom: 0.5rem;
+  display: block;
+  object-fit: contain;
+}
+
+.company-title {
+  color: #1a1a1a;
+  font-size: 4.5rem;
+  font-weight: bold;
+  margin: 0.3rem 0;
+  text-shadow: 2px 2px 4px rgba(255, 212, 0, 0.3);
+  text-align: center;
+  line-height: 1.1;
+}
+
+.company-subtitle {
+  color: #2d2d2d;
+  font-size: 2.1rem;
+  margin: 0;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.2;
+}
+
+/* Contenu principal */
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+/* Section d'information */
+.company-info {
+  color: #ffd400;
+}
+
+.info-card {
+  background: rgba(255, 212, 0, 0.1);
+  border: 2px solid rgba(255, 212, 0, 0.3);
+  padding: 2rem;
+  border-radius: 15px;
+  margin-bottom: 2rem;
+  backdrop-filter: blur(10px);
+}
+
+.info-card h2 {
+  margin-top: 0;
+  color: #ffd400;
+  font-size: 1.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.products-section h2 {
+  color: #ffd400;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.product-card {
+  background: rgba(255, 212, 0, 0.1);
+  border: 1px solid rgba(255, 212, 0, 0.3);
+  padding: 1.5rem;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 212, 0, 0.2);
+  border-color: rgba(255, 212, 0, 0.5);
+}
+
+.product-card h3 {
+  margin-top: 0;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.product-card p {
+  margin-bottom: 0;
+  color: #ecf0f1;
+  font-size: 0.9rem;
+}
+
+/* Section de connexion */
+.login-section {
+  position: sticky;
+  top: 2rem;
+  height: fit-content;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.login-card h2 {
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.login-card p {
+  color: #7f8c8d;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Section d'information de connexion */
+.login-info {
+  background: #fff8e1;
+  border: 2px solid #ffd700;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.login-info h3 {
+  color: #1a1a1a;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+.login-info ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #555;
+}
+
+.login-info li {
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+/* Formulaire */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: #1a1a1a;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input {
+  padding: 1rem;
+  border: 2px solid #e6e6e6;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  background: white;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ffd400;
+  box-shadow: 0 0 0 3px rgba(255, 212, 0, 0.2);
+}
+
+.login-btn {
+  background: linear-gradient(135deg, #ffd400, #ffb700);
+  color: #1a1a1a;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 212, 0, 0.3);
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 212, 0, 0.4);
+  background: linear-gradient(135deg, #ffb700, #ffa000);
+}
+
+.form-links {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.forgot-password {
+  color: #ffd400;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+  color: #ffb700;
+}
+
+/* Note démo */
+.demo-note {
+  background: rgba(255, 183, 0, 0.1);
+  border: 1px solid #ffb700;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.demo-note p {
+  color: #1a1a1a;
+  font-weight: 500;
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.demo-note ul {
+  margin: 0.5rem 0 0 0;
+  padding-left: 1rem;
+}
+
+.demo-note li {
+  color: #333;
+  font-size: 0.85rem;
+  margin: 0.25rem 0;
+}
+
+/* Footer */
+.footer {
+  background: rgba(0, 0, 0, 0.3);
+  color: #ffd400;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+  border-top: 2px solid rgba(255, 212, 0, 0.3);
+}
+
+.footer p {
+  margin: 0.5rem 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .logo {
+    max-height: 200px;
+    max-width: 600px;
+  }
+  
+  .company-title {
+    font-size: 2.5rem;
+  }
+  
+  .company-subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .logo-section {
+    padding: 0.5rem 1rem;
+  }
+  
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .login-section {
+    position: relative;
+  }
+}
